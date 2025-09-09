@@ -1,0 +1,102 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.staging
+
+# OCI configuration files (contains sensitive information)
+~/.oci/
+.oci/
+config
+oci_api_key.pem
+oci_api_key_public.pem
+
+# Database wallet files
+adb_wallet/
+adb_wallet.zip
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Screenshots and debug files
+*.png
+*.jpg
+*.jpeg
+error_screenshot.png
+jsoninserted_screenshot.png
+before_login_click.png
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Chrome driver
+chromedriver
+chromedriver.exe
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/

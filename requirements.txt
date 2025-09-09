@@ -1,0 +1,22 @@
+# Core dependencies for OCI Voice Copilot
+pipecat-ai[openai,deepgram,cartesia,daily,silero,webrtc]
+pipecat-ai-small-webrtc-prebuilt
+python-dotenv
+loguru
+
+# Oracle Cloud Infrastructure SDK
+oci
+
+# Oracle Database connectivity
+oracledb
+
+
+# HTTP client
+httpx
+
+# MCP (Model Context Protocol) support
+mcp
+
+# Additional utilities
+pathlib2
+fastapi
